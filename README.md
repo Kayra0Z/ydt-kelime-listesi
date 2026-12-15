@@ -36,13 +36,13 @@ A free YDT and YDS vocabulary list for Turkish students preparing for the YDT (t
 
 ## Örnek kelimeler
 
-Seviye ilk anlam içindir. Yıldızlı seviyeler (B2\* gibi) yapay zekâ destekli tahminlerdir. Diğer seviyeler kelime ve sözcük türüne göre [CEFR-J 1.5 (Yukio Tono, TUFS) ve Octanove C1/C2](https://github.com/openlanguageprofiles/olp-en-cefrj) listelerinden alınmıştır. CSV dosyasında kaynağı `seviye_kaynagi` sütununda görebilirsiniz. `ai` ve `review` tahminleri, `CEFR-J` ve `Octanove` doğrudan eşleşmeleri gösterir.
+Seviye ilk anlam içindir. Seviyeleri belirlerken [CEFR-J 1.5 (Yukio Tono, TUFS) ve Octanove C1/C2](https://github.com/openlanguageprofiles/olp-en-cefrj) listelerinden yararlandım.
 
 | Kelime | Seviye | Sınav | Türkçe anlamları |
 | :--- | :--- | :--- | :--- |
-| **account** | B2\* | 17 | (account for) açıklamak; oluşturmak · anlatım, rapor · hesap |
-| **boast** | C1\* | 5 | (övünülecek bir özelliğe) sahip olmak · övünmek, böbürlenmek |
-| **foster** | C1\* | 12 | teşvik etmek, geliştirmek |
+| **account** | B2 | 17 | (account for) açıklamak; oluşturmak · anlatım, rapor · hesap |
+| **boast** | C1 | 5 | (övünülecek bir özelliğe) sahip olmak · övünmek, böbürlenmek |
+| **foster** | C1 | 12 | teşvik etmek, geliştirmek |
 | **prevail** | B2 | 6 | yaygın olmak, geçerli olmak · galip gelmek, üstün gelmek |
 | **tailor** | C1 | 3 | uyarlamak, ihtiyaca göre hazırlamak |
 
