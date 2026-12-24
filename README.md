@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://github.com/Kayra0Z/ydt-kelime-listesi/releases"><img src="https://img.shields.io/github/downloads/Kayra0Z/ydt-kelime-listesi/total.svg?label=%C4%B0ndirme" alt="Toplam indirme sayısı"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://img.shields.io/badge/Lisans-GPLv3-blue.svg" alt="Lisans: GPLv3"></a>
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"><img src="https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-blue.svg" alt="Lisans: CC BY-SA 4.0"></a>
 </p>
 
 Bu repo, YDT ve YDS'ye hazırlananlar için **3239 kelimelik ücretsiz bir kelime listesi** içerir: EnglishAFL YDT ve YDS Extended Kelime Listesi. Liste için 2018–2026 arasındaki tüm YDT ve YDS sınavlarını (28 sınav: 9 YDT, 19 YDS) analiz ettim. Her kelimenin sınavda çıkan Türkçe anlamları, her anlamın altında o anlamla bir örnek cümle, seviyesi (B2, C1…) ve kaç sınavda çıktığı yazar.
@@ -20,7 +20,7 @@ Hazırlayan: Kayra Y. · [EnglishAFL](https://englishafl.site) · [Telegram kana
 
 ## In English
 
-A free YDT and YDS vocabulary list for Turkish students preparing for the YDT (the YKS foreign language test), YDS and YÖKDİL English exams. It covers 3239 English words picked from all 28 YDT and YDS papers from 2018 to 2026 (9 YDT, 19 YDS). Each word has its level, the number of exams it appeared in, the Turkish meanings it had in those exams and an example sentence under each meaning. It comes as a PDF (186 pages), TXT, CSV and an Anki deck, licensed under GPLv3. A shorter 1300-word version and the searchable list are at [englishafl.site/sayfalar/ydt-kelime-listesi](https://englishafl.site/sayfalar/ydt-kelime-listesi/).
+A free YDT and YDS vocabulary list for Turkish students preparing for the YDT (the YKS foreign language test), YDS and YÖKDİL English exams. It covers 3239 English words picked from all 28 YDT and YDS papers from 2018 to 2026 (9 YDT, 19 YDS). Each word has its level, the number of exams it appeared in, the Turkish meanings it had in those exams and an example sentence under each meaning. It comes as a PDF (186 pages), TXT, CSV and an Anki deck, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A shorter 1300-word version and the searchable list are at [englishafl.site/sayfalar/ydt-kelime-listesi](https://englishafl.site/sayfalar/ydt-kelime-listesi/).
 
 ## Liste hakkında
 
@@ -76,7 +76,16 @@ Okuma kaynakları ve Anki hakkında bilgiler [Telegram kanalımda](https://t.me/
 
 - Eski sürüm (8722 anlamlı, örnek cümlesiz liste) [önceki sürümlerde](https://github.com/Kayra0Z/ydt-kelime-listesi/releases) duruyor.
 
-- Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekli paylaşımlar için (sosyal medya gönderileri, ticari amaçlar vb.) bana ulaşıp listeyi kullanacağınızı bildirin. İzin için bir şartım yok, sadece kimlerin paylaştığını bilmek istiyorum.
+- Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekte paylaşırsanız (sosyal medya gönderileri, ticari amaçlar vb.) bana haber verirseniz sevinirim. Şart değil, sadece kimlerin paylaştığını bilmek istiyorum.
+
+## Lisans
+
+Liste [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılıyor. Kaynak olarak EnglishAFL'i (englishafl.site) ve lisansı belirterek dosyaları kopyalayabilir, basıp dağıtabilir ve değiştirebilirsiniz. Değiştirdiğiniz bir sürümü paylaşırken neyi değiştirdiğinizi yazın ve aynı lisansı kullanın.
+
+Kullandığım kaynaklar:
+
+- Seviyeler: [CEFR-J Wordlist 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj) (Yukio Tono, Tokyo University of Foreign Studies) ve [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) (CC BY-SA 4.0). Bu listelerde olmayan kelimelerin seviyesi tahmindir, bazı seviyeleri de sınavdaki anlama göre değiştirdim.
+- Anki destesindeki telaffuzlar: [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0), [kaikki.org](https://kaikki.org) üzerinden. Birkaçını düzelttim.
 
 ## İletişim
 
