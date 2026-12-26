@@ -1,34 +1,35 @@
-# YDT ve YDS Kelime Listesi (3239 Kelime, PDF, TXT ve CSV)
+# YDT ve YDS Kelime Listesi (PDF, TXT, CSV ve Anki)
 
-> YDT, YDS ve YÖKDİL'e hazırlananlar için ücretsiz çıkmış kelimeler listesi: 28 çıkmış sınavdaki kelimeler, anlam, seviye ve örnek cümleleriyle
+> YDT, YDS ve YÖKDİL'e hazırlananlar için ücretsiz çıkmış kelimeler: 29 sınavdan 3300 kelimelik YDS ve 1300 kelimelik YDT listesi, anlam, seviye ve örnek cümleleriyle
 
 <p>
   <a href="https://github.com/Kayra0Z/ydt-kelime-listesi/releases"><img src="https://img.shields.io/github/downloads/Kayra0Z/ydt-kelime-listesi/total.svg?label=%C4%B0ndirme" alt="Toplam indirme sayısı"></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"><img src="https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-blue.svg" alt="Lisans: CC BY-SA 4.0"></a>
 </p>
 
-Bu repo, YDT ve YDS'ye hazırlananlar için **3239 kelimelik ücretsiz bir kelime listesi** içerir: EnglishAFL YDT ve YDS Extended Kelime Listesi. Liste için 2018–2026 arasındaki tüm YDT ve YDS sınavlarını (28 sınav: 9 YDT, 19 YDS) analiz ettim. Her kelimenin sınavda çıkan Türkçe anlamları, her anlamın altında o anlamla bir örnek cümle, seviyesi (B2, C1…) ve kaç sınavda çıktığı yazar.
+Bu repoda iki ücretsiz liste var: **YDS Kelime Listesi (3300 kelime)** ve **YDT Kelime Listesi (1300 kelime)**. İkisi için de 2018–2026 arasındaki tüm YDT ve YDS sınavlarını (29 sınav: 9 YDT, 20 YDS) analiz ettim. YDT listesindeki kelimelerin tamamı YDS listesinde de var, birini seçmeniz yeterli. Her kelimenin sınavda çıkan Türkçe anlamları, her anlamın altında o anlamla bir örnek cümle, seviyesi (B2, C1…) ve kaç sınavda çıktığı yazar.
 
-**İndir:**
-
-- [YDT kelime listesi PDF (3239 kelime)](https://englishafl.site/ydt-yds-kelime-listesi-extended-englishafl.pdf) (1,4 MB)
-- [YDT kelime listesi TXT](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/ydt_kelime_listesi.txt) ve [CSV](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/ydt_kelime_listesi.csv)
-- [YDT/YDS kelime listesi Anki destesi](https://ankiweb.net/shared/info/2034804184) (3239 kart)
-- Aranabilir liste: [englishafl.site/sayfalar/ydt-kelime-listesi](https://englishafl.site/sayfalar/ydt-kelime-listesi/)
+| İndir | YDS Kelime Listesi (3300) | YDT Kelime Listesi (1300) |
+| :--- | :--- | :--- |
+| PDF | [191 sayfa, 1,5 MB](https://englishafl.site/ydt-yds-kelime-listesi-extended-englishafl.pdf) | [99 sayfa, 645 KB](https://englishafl.site/ydt-yds-kelime-listesi-englishafl.pdf) |
+| TXT | [yds_kelime_listesi.txt](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/yds_kelime_listesi.txt) | [ydt_kelime_listesi.txt](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/ydt_kelime_listesi.txt) |
+| CSV | [yds_kelime_listesi.csv](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/yds_kelime_listesi.csv) | [ydt_kelime_listesi.csv](https://github.com/Kayra0Z/ydt-kelime-listesi/releases/latest/download/ydt_kelime_listesi.csv) |
+| Anki | [3300 kart](https://ankiweb.net/shared/info/2034804184) | [1300 kart](https://ankiweb.net/shared/info/495098837) |
+| Sitede ara | [YDS kelime listesi](https://englishafl.site/sayfalar/yds-kelime-listesi/) | [YDT kelime listesi](https://englishafl.site/sayfalar/ydt-kelime-listesi/) |
 
 Hazırlayan: Kayra Y. · [EnglishAFL](https://englishafl.site) · [Telegram kanalı](https://t.me/s/englishafl)
 
 ## In English
 
-A free YDT and YDS vocabulary list for Turkish students preparing for the YDT (the YKS foreign language test), YDS and YÖKDİL English exams. It covers 3239 English words picked from all 28 YDT and YDS papers from 2018 to 2026 (9 YDT, 19 YDS). Each word has its level, the number of exams it appeared in, the Turkish meanings it had in those exams and an example sentence under each meaning. It comes as a PDF (186 pages), TXT, CSV and an Anki deck, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A shorter 1300-word version and the searchable list are at [englishafl.site/sayfalar/ydt-kelime-listesi](https://englishafl.site/sayfalar/ydt-kelime-listesi/).
+Two free vocabulary lists for Turkish students preparing for the YDS, the YDT (the YKS foreign language test) and YÖKDİL English exams, picked from all 29 YDT and YDS papers from 2018 to 2026 (9 YDT, 20 YDS). The YDS list has 3300 words. The YDT list has 1300, and all of them are in the YDS list too. Each word has its level, the number of exams it appeared in, the Turkish meanings it had in those exams and an example sentence under each meaning. Both come as PDF, TXT, CSV and an Anki deck, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You can search them at [englishafl.site](https://englishafl.site/sayfalar/yds-kelime-listesi/).
 
-## Liste hakkında
+## Listeler hakkında
 
 | | |
 | :--- | :--- |
-| Kelime sayısı | 3239 |
+| Kelime sayısı | YDS listesi 3300, YDT listesi 1300 |
 | İçerik | Türkçe anlamlar, her anlamın altında örnek cümle, seviye, kaç sınavda çıktığı, bazı kelimelerde not |
-| Kaynak | ÖSYM'nin 2018–2026 arasındaki tüm YDT ve YDS sınavları (28 sınav) |
+| Kaynak | ÖSYM'nin 2018–2026 arasındaki tüm YDT ve YDS sınavları (29 sınav) |
 | YÖKDİL | Benzer akademik kelimeleri kullandığı için YÖKDİL'e hazırlananlar için de uygun |
 | Düzen | Kaç sınavda çıktığına göre dört grup (10+, 5–9, 2–4, 1), her grupta alfabetik |
 | Format | PDF, TXT, CSV, Anki destesi |
@@ -40,9 +41,9 @@ Seviye ilk anlam içindir. Seviyeleri belirlerken [CEFR-J 1.5 (Yukio Tono, TUFS)
 
 | Kelime | Seviye | Sınav | Türkçe anlamları |
 | :--- | :--- | :--- | :--- |
-| **account** | B2 | 17 | (account for) açıklamak; oluşturmak · anlatım, rapor · hesap |
+| **account** | B2 | 18 | (account for) açıklamak; oluşturmak · anlatım, rapor · hesap |
 | **boast** | C1 | 5 | (övünülecek bir özelliğe) sahip olmak · övünmek, böbürlenmek |
-| **foster** | C1 | 12 | teşvik etmek, geliştirmek |
+| **foster** | C1 | 13 | teşvik etmek, geliştirmek |
 | **prevail** | B2 | 6 | yaygın olmak, geçerli olmak · galip gelmek, üstün gelmek |
 | **tailor** | C1 | 3 | uyarlamak, ihtiyaca göre hazırlamak |
 
@@ -53,20 +54,20 @@ PDF'te her anlamın altında bir örnek cümle var:
 
 ## Hangi listeyi kullanmalıyım?
 
-EnglishAFL'de iki kelime listesi ve bir phrasal verb listesi var:
+2018–2026 arasındaki 20 YDS'nin 100 kelime sorusunda çıkan doğru cevapların 100'ü YDS listesinde, 45'i YDT listesinde. YDT'nin 36 kelime sorusunda bu sayılar 36 ve 16. Listeler bu sınavlardan hazırlandı, yani sayılar gelecek sınav için bir tahmin değil.
 
-| | Bu liste (3239 kelime) | [YDT Kelime Listesi (1300 kelime)](https://englishafl.site/sayfalar/ydt-kelime-listesi/) | [YDT Phrasal Verb Listesi (160)](https://github.com/Kayra0Z/ydt-phrasal-verb-listesi) |
-| :--- | :--- | :--- | :--- |
-| Kapsam | Geniş: 1300 kelimeye sınavlarda en sık çıkan diğer kelimeler eklendi | Seçilmiş: en gerekli ve önemli kelimeler | Şıklarda çıkan tüm phrasal verb'ler ve parçalarda sık geçenler |
-| İçerik | Anlam, örnek cümle, seviye | Anlam, örnek cümle, seviye | Anlam, tek kelimelik karşılık, örnek cümle |
-| Anki | [Deste](https://ankiweb.net/shared/info/2034804184) | [Deste](https://ankiweb.net/shared/info/495098837) | [Deste](https://ankiweb.net/shared/info/2081137670) |
-| Kimin için | Kelime bilgisini baştan sona kontrol etmek isteyenler | Sınava kısa süre kalanlar, daha az ama önemli kelimeye çalışmak isteyenler | Phrasal verb sorularına hazırlananlar |
+| | YDS Kelime Listesi (3300) | YDT Kelime Listesi (1300) |
+| :--- | :--- | :--- |
+| Kapsam | Geniş: 1300 kelime, kelime sorularının bütün cevapları ve şıkları, okuma parçalarında sık geçenler | Seçilmiş: en gerekli ve önemli kelimeler |
+| Kimin için | YDS'ye hazırlananlar, kelime bilgisini baştan sona kontrol etmek isteyenler | YDT'ye hazırlananlar, sınava kısa süre kalanlar |
 
-Preposition'lar için ayrı bir liste var: [YDT Preposition Listesi (250 kalıp)](https://github.com/Kayra0Z/ydt-preposition-listesi), 178 preposition sorusunda çıkan kalıplar (due to, despite) ve parçalarda sık geçenler (impact on, responsible for). Bağlaçlar için de: [YDT Bağlaçlar Listesi (79 bağlaç)](https://github.com/Kayra0Z/ydt-baglaclar-listesi), 150 bağlaç sorusunun şıklarında çıkan bağlaçlar.
+Phrasal verb'ler ayrı bir listede: [YDT Phrasal Verb Listesi (163)](https://github.com/Kayra0Z/ydt-phrasal-verb-listesi), şıklarda çıkanların hepsi ve parçalarda sık geçenler.
+
+Preposition'lar için ayrı bir liste var: [YDT Preposition Listesi (251 kalıp)](https://github.com/Kayra0Z/ydt-preposition-listesi), 185 preposition sorusunda çıkan kalıplar (due to, despite) ve parçalarda sık geçenler (impact on, responsible for). Bağlaçlar için de: [YDT Bağlaçlar Listesi (81 bağlaç)](https://github.com/Kayra0Z/ydt-baglaclar-listesi), 156 bağlaç sorusunun şıklarında çıkan bağlaçlar.
 
 ## Nasıl kullanmalıyım?
 
-Kelime öğrenmek için önerdiğim yol ezber değil, İngilizce metin okumak: makale, kitap vs. Bu listenin en önemli ve bence en çok işe yarayan görevi eksiklerinizi görmenizi sağlaması. Mesela sınava kısa süre kala bilmediğiniz kelime kalıp kalmadığını görmek için gözden geçirebilirsiniz. Yine de ezberlemek isterseniz Anki kullanabilirsiniz, bir şeyleri ezberlemenin en iyi yoludur.
+Kelime öğrenmek için önerdiğim yol ezber değil, İngilizce metin okumak: makale, kitap vs. Bu listelerin en önemli ve bence en çok işe yarayan görevi eksiklerinizi görmenizi sağlaması. Mesela sınava kısa süre kala bilmediğiniz kelime kalıp kalmadığını görmek için gözden geçirebilirsiniz. Yine de ezberlemek isterseniz Anki kullanabilirsiniz, bir şeyleri ezberlemenin en iyi yoludur.
 
 Kelimeler sınavlarda kaç kez çıktığına göre gruplandı; en sık çıkanlardan başlayın. Örnek cümleler sınava benzer şekilde, bilimsel metin tarzında yazıldı, yani kelimenin nasıl kullanıldığını onlardan görürsünüz.
 
@@ -74,18 +75,19 @@ Okuma kaynakları ve Anki hakkında bilgiler [Telegram kanalımda](https://t.me/
 
 ## Ek bilgiler
 
-- Eski sürüm (8722 anlamlı, örnek cümlesiz liste) [önceki sürümlerde](https://github.com/Kayra0Z/ydt-kelime-listesi/releases) duruyor.
+- YDS listesi, daha önce burada “Extended” adıyla duran 3239 kelimelik listenin yenisi. 322 kelime eklendi, 261 kelime çıkarıldı. `ydt_kelime_listesi` dosyalarında artık 1300 kelimelik YDT listesi var.
+- Eski sürümler (3239 kelimelik liste ve 8722 anlamlı, örnek cümlesiz liste) [önceki sürümlerde](https://github.com/Kayra0Z/ydt-kelime-listesi/releases) duruyor.
 
 - Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekte paylaşırsanız (sosyal medya gönderileri, ticari amaçlar vb.) bana haber verirseniz sevinirim. Şart değil, sadece kimlerin paylaştığını bilmek istiyorum.
 
 ## Lisans
 
-Liste [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılıyor. Kaynak olarak EnglishAFL'i (englishafl.site) ve lisansı belirterek dosyaları kopyalayabilir, basıp dağıtabilir ve değiştirebilirsiniz. Değiştirdiğiniz bir sürümü paylaşırken neyi değiştirdiğinizi yazın ve aynı lisansı kullanın.
+Listeler [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılıyor. Kaynak olarak EnglishAFL'i (englishafl.site) ve lisansı belirterek dosyaları kopyalayabilir, basıp dağıtabilir ve değiştirebilirsiniz. Değiştirdiğiniz bir sürümü paylaşırken neyi değiştirdiğinizi yazın ve aynı lisansı kullanın.
 
 Kullandığım kaynaklar:
 
 - Seviyeler: [CEFR-J Wordlist 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj) (Yukio Tono, Tokyo University of Foreign Studies) ve [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) (CC BY-SA 4.0). Bu listelerde olmayan kelimelerin seviyesi tahmindir, bazı seviyeleri de sınavdaki anlama göre değiştirdim.
-- Anki destesindeki telaffuzlar: [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0), [kaikki.org](https://kaikki.org) üzerinden. Birkaçını düzelttim.
+- Anki destelerindeki telaffuzlar: [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0), [kaikki.org](https://kaikki.org) üzerinden. Birkaçını düzelttim.
 
 ## İletişim
 
